@@ -284,6 +284,19 @@ html:not(.sealed) .env:not(.gone){display:none}
 .lb-c{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:rgba(255,255,255,.75);font-size:14px;margin:0}
 @media(max-width:600px){.lb-p,.lb-n{top:auto;bottom:10px;transform:none}.lb-p{left:calc(50% - 110px)}.lb-n{right:calc(50% - 110px)}.lb-c{bottom:24px}}
 @media(prefers-reduced-motion:reduce){.lb img{animation:none}.gal .ph:hover>img{transform:none}}
+
+/* hero photo with studio wall: on wide screens the couple sits right, names on the wall */
+@media(min-width:900px){
+.hero .ph{background:linear-gradient(180deg,#AFA2A9 0%,#B8AFB2 32%,#ACA8B6 62%,#A9A2AB 100%)}
+.hero .ph>img{left:auto;right:0;width:60%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero{color:#221D19}
+.hero .shade{background:linear-gradient(90deg,rgba(255,250,245,.28) 0%,rgba(255,250,245,0) 55%)}
+.top .mark,.top nav a,.cue{color:#221D19;text-shadow:none}
+.cue span{background:rgba(34,29,25,.6)}
+.btn.glass{color:#221D19;border-color:rgba(34,29,25,.55)}
+.btn.glass:hover{background:#221D19;color:#FFFDF8}
+.hero .love{color:#3A322D}
+}
 </style>
 </head>
 <body>
@@ -307,7 +320,7 @@ html:not(.sealed) .env:not(.gone){display:none}
 
 <div class="bar" id="bar" aria-hidden="true"></div>
 <header class="hero" id="top">
-<div class="ph t4 has" data-label="Hero photo or video" id="heroMedia"><img src="photos/hero.jpg" alt="Chiamaka resting her head on Tochukwu's shoulder" style="object-position:50% 9%" loading="eager" fetchpriority="high" decoding="async"></div>
+<div class="ph t4 has" data-label="Hero photo or video" id="heroMedia"><img src="photos/hero2.jpg" alt="Tochukwu in a pinstripe suit with Chiamaka leaning on his shoulder" style="object-position:50% 30%" loading="eager" fetchpriority="high" decoding="async"></div>
 <div class="shade"></div>
 <div class="top">
 <a href="#top" aria-label="Back to top"><svg class="mark" aria-hidden="true"><use href="#mono" fill="currentColor"/></svg></a>
@@ -331,9 +344,9 @@ html:not(.sealed) .env:not(.gone){display:none}
 <section class="band story" id="story"><div class="wrap">
 <div class="narrow"><p class="kicker">Our story</p><h2>How we <i>got here</i></h2><p class="lede">The full story is on its way. For now, here’s where each chapter will go.</p></div>
 <div>
-<div class="ch"><div class="ph t1 has" data-label="Photo: how we met"><img src="photos/p262.jpg" alt="Chiamaka leaning on Tochukwu, laughing" style="object-position:50% 26%" loading="lazy" decoding="async"></div><div><p class="n">Chapter one</p><h3>How we met</h3><p>Story coming soon.</p></div></div>
-<div class="ch"><div class="ph t3 has" data-label="Photo: falling in love"><img src="photos/story2.jpg" alt="Chiamaka and Tochukwu in an embrace" style="object-position:50% 22%" loading="lazy" decoding="async"></div><div><p class="n">Chapter two</p><h3>Falling in love</h3><p>Story coming soon.</p></div></div>
-<div class="ch"><div class="ph t6 has" data-label="Photo: the proposal"><img src="photos/p41.jpg" alt="Tochukwu kissing Chiamaka on the cheek" style="object-position:50% 22%" loading="lazy" decoding="async"></div><div><p class="n">Chapter three</p><h3>The proposal</h3><p>Story coming soon.</p></div></div>
+<div class="ch"><div class="ph t1 has" data-label="Photo: how we met"><img src="photos/pro-hands.jpg" alt="Tochukwu and Chiamaka holding hands, smiling at each other" style="object-position:50% 30%" loading="lazy" decoding="async"></div><div><p class="n">Chapter one</p><h3>How we met</h3><p>Story coming soon.</p></div></div>
+<div class="ch"><div class="ph t3 has" data-label="Photo: falling in love"><img src="photos/pro-chair.jpg" alt="Chiamaka seated in an armchair with Tochukwu standing beside her" style="object-position:50% 45%" loading="lazy" decoding="async"></div><div><p class="n">Chapter two</p><h3>Falling in love</h3><p>Story coming soon.</p></div></div>
+<div class="ch"><div class="ph t6 has" data-label="Photo: the proposal"><img src="photos/pro-trad-kiss.jpg" alt="Tochukwu kissing Chiamaka on the cheek in traditional attire" style="object-position:50% 22%" loading="lazy" decoding="async"></div><div><p class="n">Chapter three</p><h3>The proposal</h3><p>Story coming soon.</p></div></div>
 </div>
 </div></section>
 
@@ -351,29 +364,34 @@ html:not(.sealed) .env:not(.gone){display:none}
 <section class="band gallery" id="gallery"><div class="wrap">
 <div class="narrow"><p class="kicker">Gallery</p><h2>A few <i>favourite moments</i></h2></div>
 <div class="gal" id="gal">
-<button class="ph has w2 h2" type="button" data-i="0" aria-label="Open photo 1 of 23"><img src="photos/p79.jpg" alt="Chiamaka and Tochukwu, photo 1" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="1" aria-label="Open photo 2 of 23"><img src="photos/p117.jpg" alt="Chiamaka and Tochukwu, photo 2" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="2" aria-label="Open photo 3 of 23"><img src="photos/p132.jpg" alt="Chiamaka and Tochukwu, photo 3" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="3" aria-label="Open photo 4 of 23"><img src="photos/ct-01.jpg" alt="Chiamaka and Tochukwu, photo 4" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="4" aria-label="Open photo 5 of 23"><img src="photos/ct-02.jpg" alt="Chiamaka and Tochukwu, photo 5" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="5" aria-label="Open photo 6 of 23"><img src="photos/ct-03.jpg" alt="Chiamaka and Tochukwu, photo 6" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="6" aria-label="Open photo 7 of 23"><img src="photos/ct-04.jpg" alt="Chiamaka and Tochukwu, photo 7" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="7" aria-label="Open photo 8 of 23"><img src="photos/ct-05.jpg" alt="Chiamaka and Tochukwu, photo 8" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="8" aria-label="Open photo 9 of 23"><img src="photos/ct-06.jpg" alt="Chiamaka and Tochukwu, photo 9" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="9" aria-label="Open photo 10 of 23"><img src="photos/ct-07.jpg" alt="Chiamaka and Tochukwu, photo 10" loading="lazy" decoding="async"></button>
-<button class="ph has w2 h2" type="button" data-i="10" aria-label="Open photo 11 of 23"><img src="photos/ct-08.jpg" alt="Chiamaka and Tochukwu, photo 11" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="11" aria-label="Open photo 12 of 23"><img src="photos/ct-09.jpg" alt="Chiamaka and Tochukwu, photo 12" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="12" aria-label="Open photo 13 of 23"><img src="photos/ct-10.jpg" alt="Chiamaka and Tochukwu, photo 13" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="13" aria-label="Open photo 14 of 23"><img src="photos/ct-11.jpg" alt="Chiamaka and Tochukwu, photo 14" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="14" aria-label="Open photo 15 of 23"><img src="photos/ct-12.jpg" alt="Chiamaka and Tochukwu, photo 15" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="15" aria-label="Open photo 16 of 23"><img src="photos/ct-13.jpg" alt="Chiamaka and Tochukwu, photo 16" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="16" aria-label="Open photo 17 of 23"><img src="photos/ct-14.jpg" alt="Chiamaka and Tochukwu, photo 17" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="17" aria-label="Open photo 18 of 23"><img src="photos/ct-15.jpg" alt="Chiamaka and Tochukwu, photo 18" loading="lazy" decoding="async"></button>
-<button class="ph has w2 h2" type="button" data-i="18" aria-label="Open photo 19 of 23"><img src="photos/ct-16.jpg" alt="Chiamaka and Tochukwu, photo 19" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="19" aria-label="Open photo 20 of 23"><img src="photos/ct-17.jpg" alt="Chiamaka and Tochukwu, photo 20" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="20" aria-label="Open photo 21 of 23"><img src="photos/ct-18.jpg" alt="Chiamaka and Tochukwu, photo 21" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="21" aria-label="Open photo 22 of 23"><img src="photos/ct-19.jpg" alt="Chiamaka and Tochukwu, photo 22" loading="lazy" decoding="async"></button>
-<button class="ph has" type="button" data-i="22" aria-label="Open photo 23 of 23"><img src="photos/ct-20.jpg" alt="Chiamaka and Tochukwu, photo 23" loading="lazy" decoding="async"></button>
+<button class="ph has w2 h2" type="button" data-i="0" aria-label="Open photo 1 of 28"><img src="photos/p79.jpg" alt="Chiamaka and Tochukwu, photo 1" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="1" aria-label="Open photo 2 of 28"><img src="photos/p262.jpg" alt="Chiamaka and Tochukwu, photo 2" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="2" aria-label="Open photo 3 of 28"><img src="photos/p117.jpg" alt="Chiamaka and Tochukwu, photo 3" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="3" aria-label="Open photo 4 of 28"><img src="photos/story2.jpg" alt="Chiamaka and Tochukwu, photo 4" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="4" aria-label="Open photo 5 of 28"><img src="photos/p132.jpg" alt="Chiamaka and Tochukwu, photo 5" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="5" aria-label="Open photo 6 of 28"><img src="photos/p41.jpg" alt="Chiamaka and Tochukwu, photo 6" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="6" aria-label="Open photo 7 of 28"><img src="photos/p107.jpg" alt="Chiamaka and Tochukwu, photo 7" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="7" aria-label="Open photo 8 of 28"><img src="photos/p35.jpg" alt="Chiamaka and Tochukwu, photo 8" loading="lazy" decoding="async"></button>
+<button class="ph has w2 h2" type="button" data-i="8" aria-label="Open photo 9 of 28"><img src="photos/ct-01.jpg" alt="Chiamaka and Tochukwu, photo 9" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="9" aria-label="Open photo 10 of 28"><img src="photos/ct-02.jpg" alt="Chiamaka and Tochukwu, photo 10" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="10" aria-label="Open photo 11 of 28"><img src="photos/ct-03.jpg" alt="Chiamaka and Tochukwu, photo 11" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="11" aria-label="Open photo 12 of 28"><img src="photos/ct-04.jpg" alt="Chiamaka and Tochukwu, photo 12" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="12" aria-label="Open photo 13 of 28"><img src="photos/ct-05.jpg" alt="Chiamaka and Tochukwu, photo 13" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="13" aria-label="Open photo 14 of 28"><img src="photos/ct-06.jpg" alt="Chiamaka and Tochukwu, photo 14" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="14" aria-label="Open photo 15 of 28"><img src="photos/ct-07.jpg" alt="Chiamaka and Tochukwu, photo 15" loading="lazy" decoding="async"></button>
+<button class="ph has w2 h2" type="button" data-i="15" aria-label="Open photo 16 of 28"><img src="photos/ct-08.jpg" alt="Chiamaka and Tochukwu, photo 16" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="16" aria-label="Open photo 17 of 28"><img src="photos/ct-09.jpg" alt="Chiamaka and Tochukwu, photo 17" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="17" aria-label="Open photo 18 of 28"><img src="photos/ct-10.jpg" alt="Chiamaka and Tochukwu, photo 18" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="18" aria-label="Open photo 19 of 28"><img src="photos/ct-11.jpg" alt="Chiamaka and Tochukwu, photo 19" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="19" aria-label="Open photo 20 of 28"><img src="photos/ct-12.jpg" alt="Chiamaka and Tochukwu, photo 20" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="20" aria-label="Open photo 21 of 28"><img src="photos/ct-13.jpg" alt="Chiamaka and Tochukwu, photo 21" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="21" aria-label="Open photo 22 of 28"><img src="photos/ct-14.jpg" alt="Chiamaka and Tochukwu, photo 22" loading="lazy" decoding="async"></button>
+<button class="ph has w2 h2" type="button" data-i="22" aria-label="Open photo 23 of 28"><img src="photos/ct-15.jpg" alt="Chiamaka and Tochukwu, photo 23" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="23" aria-label="Open photo 24 of 28"><img src="photos/ct-16.jpg" alt="Chiamaka and Tochukwu, photo 24" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="24" aria-label="Open photo 25 of 28"><img src="photos/ct-17.jpg" alt="Chiamaka and Tochukwu, photo 25" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="25" aria-label="Open photo 26 of 28"><img src="photos/ct-18.jpg" alt="Chiamaka and Tochukwu, photo 26" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="26" aria-label="Open photo 27 of 28"><img src="photos/ct-19.jpg" alt="Chiamaka and Tochukwu, photo 27" loading="lazy" decoding="async"></button>
+<button class="ph has" type="button" data-i="27" aria-label="Open photo 28 of 28"><img src="photos/ct-20.jpg" alt="Chiamaka and Tochukwu, photo 28" loading="lazy" decoding="async"></button>
 </div>
 </div></section>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
@@ -393,7 +411,7 @@ html:not(.sealed) .env:not(.gone){display:none}
 </div></section>
 
 <section class="rsvp" id="rsvp">
-<div class="ph t3 has" data-label="RSVP photo"><img src="photos/p107.jpg" alt="Tochukwu seated with Chiamaka beside him" style="object-position:50% 28%" loading="lazy" decoding="async"></div>
+<div class="ph t3 has" data-label="RSVP photo"><img src="photos/pro-trad-hug.jpg" alt="Chiamaka and Tochukwu embracing in traditional attire" style="object-position:50% 25%" loading="lazy" decoding="async"></div>
 <div class="side"><div>
 <p class="kicker">RSVP</p><h2>Will you <i>join us?</i></h2>
 <p class="lede" style="margin-left:0">Let us know you’re coming and you’ll get a personal access card to show at the entrance.</p>
@@ -433,7 +451,7 @@ html:not(.sealed) .env:not(.gone){display:none}
 </div></section>
 
 <footer class="end">
-<div class="ph t6 has" data-label="Closing photo"><img src="photos/p35.jpg" alt="Chiamaka and Tochukwu standing together" style="object-position:50% 6%" loading="lazy" decoding="async"></div><div class="shade"></div>
+<div class="ph t6 has" data-label="Closing photo"><img src="photos/pro-trad-staff.jpg" alt="Chiamaka and Tochukwu in traditional attire, Tochukwu holding a carved staff" style="object-position:50% 25%" loading="lazy" decoding="async"></div><div class="shade"></div>
 <div class="in">
 <svg aria-hidden="true"><use href="#mono" fill="currentColor"/></svg>
 <h2>See you <i>there</i></h2>
