@@ -297,6 +297,13 @@ html:not(.sealed) .env:not(.gone){display:none}
 .btn.glass:hover{background:#221D19;color:#FFFDF8}
 .hero .love{color:#3A322D}
 }
+
+/* story pull quote */
+.ch h3 i{font-weight:400}
+.vow{max-width:760px;margin:clamp(64px,9vw,110px) auto 0;text-align:center}
+.vow blockquote{margin:0;font:italic 400 clamp(30px,4.4vw,50px)/1.2 'Cormorant Garamond',Georgia,serif;color:var(--ink);text-wrap:balance;font-size-adjust:none}
+.vow figcaption{margin-top:18px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--olive)}
+.vow figcaption::before{content:"";display:block;width:40px;height:1px;background:var(--olive);margin:0 auto 14px}
 </style>
 </head>
 <body>
@@ -342,12 +349,13 @@ html:not(.sealed) .env:not(.gone){display:none}
 </div></section>
 
 <section class="band story" id="story"><div class="wrap">
-<div class="narrow"><p class="kicker">Our story</p><h2>How we <i>got here</i></h2><p class="lede">The full story is on its way. For now, here’s where each chapter will go.</p></div>
+<div class="narrow"><p class="kicker">Our story</p><h2>A new <i>season</i></h2></div>
 <div>
-<div class="ch"><div class="ph t1 has" data-label="Photo: how we met"><img src="photos/pro-hands.jpg" alt="Tochukwu and Chiamaka holding hands, smiling at each other" style="object-position:50% 30%" loading="lazy" decoding="async"></div><div><p class="n">Chapter one</p><h3>How we met</h3><p>Story coming soon.</p></div></div>
-<div class="ch"><div class="ph t3 has" data-label="Photo: falling in love"><img src="photos/pro-chair.jpg" alt="Chiamaka seated in an armchair with Tochukwu standing beside her" style="object-position:50% 45%" loading="lazy" decoding="async"></div><div><p class="n">Chapter two</p><h3>Falling in love</h3><p>Story coming soon.</p></div></div>
-<div class="ch"><div class="ph t6 has" data-label="Photo: the proposal"><img src="photos/pro-trad-kiss.jpg" alt="Tochukwu kissing Chiamaka on the cheek in traditional attire" style="object-position:50% 22%" loading="lazy" decoding="async"></div><div><p class="n">Chapter three</p><h3>The proposal</h3><p>Story coming soon.</p></div></div>
+<div class="ch"><div class="ph t1 has" data-label="Story photo"><img src="photos/pro-hands.jpg" alt="Tochukwu and Chiamaka holding hands, smiling at each other" style="object-position:50% 30%" loading="lazy" decoding="async"></div><div><p class="n">One</p><h3>It’s a new chapter.</h3></div></div>
+<div class="ch"><div class="ph t3 has" data-label="Story photo"><img src="photos/pro-chair.jpg" alt="Chiamaka seated in an armchair with Tochukwu standing beside her" style="object-position:50% 45%" loading="lazy" decoding="async"></div><div><p class="n">Two</p><h3>A new season.</h3></div></div>
+<div class="ch"><div class="ph t6 has" data-label="Story photo"><img src="photos/pro-trad-kiss.jpg" alt="Tochukwu kissing Chiamaka on the cheek in traditional attire" style="object-position:50% 22%" loading="lazy" decoding="async"></div><div><p class="n">Three</p><h3>We’re not done. <i>We’re just beginning.</i></h3></div></div>
 </div>
+<figure class="vow"><blockquote>“I’m getting married to the best woman in the world.”</blockquote><figcaption>Tochukwu</figcaption></figure>
 </div></section>
 
 <section class="break" aria-label="Photo"><div class="ph t2 has" data-label="Full-width photo"><img src="photos/p202.jpg" alt="Chiamaka resting her head on Tochukwu's shoulder" style="object-position:50% 42%" loading="lazy" decoding="async"></div><div class="shade"></div><p>28 · 12 · 2026</p></section>
@@ -2818,7 +2826,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const bar=document.getElementById('bar');
 if(!reduce&&'IntersectionObserver' in window){
   document.documentElement.classList.add('anim');
-  const groups=[['.narrow>*:not(.count)',0.1],['.count',0],['.ch>div:not(.ph)>*',0.1],['.day .cell',0.12],['.gal .ph',0.08],['.fam .two>div',0.15],['.cards>.card',0.12],['.rsvp .side>div>*:not(#result)',0.08],['.end .in>*',0.12]];
+  const groups=[['.narrow>*:not(.count)',0.1],['.count',0],['.ch>div:not(.ph)>*',0.1],['.day .cell',0.12],['.gal .ph',0.08],['.fam .two>div',0.15],['.cards>.card',0.12],['.rsvp .side>div>*:not(#result)',0.08],['.end .in>*',0.12],['.vow',0]];
   for(const [sel,step] of groups){
     const seen=new Map();
     document.querySelectorAll(sel).forEach(el=>{const p=el.parentElement;const i=seen.get(p)||0;seen.set(p,i+1);el.classList.add('rv');el.style.setProperty('--d',(i*step).toFixed(2)+'s')});
